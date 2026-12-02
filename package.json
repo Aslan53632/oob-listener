@@ -1,0 +1,13 @@
+{
+  "name": "oob-listener",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Out-of-band callback listener for authorised SSRF and blind XSS testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
